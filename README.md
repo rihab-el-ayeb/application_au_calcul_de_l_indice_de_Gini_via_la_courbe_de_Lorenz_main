@@ -1,0 +1,1 @@
+# application_au_calcul_de_l_indice_de_Gini_via_la_courbe_de_Lorenz_main
